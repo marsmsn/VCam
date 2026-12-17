@@ -59,7 +59,6 @@ ssh root@设备IP "killall -9 SpringBoard"
 - 越狱环境（unc0ver / checkra1n / Dopamine / palera1n）
 - 或 TrollStore
 
-## 技术栈
 
 - Theos + Logos (Objective-C++)
 - AVFoundation / CoreMedia / CoreVideo
